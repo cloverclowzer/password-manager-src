@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self';">
+    <title>SILLY.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <section id="authView" class="panel">
+            <h1>heyyy :3</h1>
+            <p>password?</p>
+
+            <form id="authForm">
+                <label for="masterPassword">password :3</label>
+                <input id="masterPassword" type="password" autocomplete="current-password" required>
+                <button id="authButton" type="submit">open silly</button>
+            </form>
+
+            <p id="authError" class="message"></p>
+        </section>
+
+        <section id="vaultView" class="hidden">
+            <div class="heading">
+                <h1>my passwords</h1>
+                <button id="lockButton" class="secondary" type="button">lock</button>
+            </div>
+
+            <nav>
+                <button id="vaultTab" class="tab active" type="button">passwords</button>
+                <button id="hasherTab" class="tab" type="button">passwordhasher</button>
+            </nav>
+
+            <section id="vaultPage">
+                <section class="panel">
+                    <h2>add one +</h2>
+                    <form id="entryForm">
+                        <label for="site">website</label>
+                        <input id="site" maxlength="200" placeholder="example.com" required>
+
+                        <label for="username">username</label>
+                        <input id="username" maxlength="200" autocomplete="off">
+
+                        <label for="entryPassword">password</label>
+                        <input id="entryPassword" type="password" maxlength="2000" autocomplete="new-password" required>
+
+                        <label for="notes">lil note</label>
+                        <input id="notes" maxlength="2000" placeholder="anything useful">
+
+                        <button type="submit">save +</button>
+                    </form>
+                    <p id="saveMessage" class="message"></p>
+                </section>
+
+                <div class="heading saved-heading">
+                    <h2>saved stuff</h2>
+                    <input id="search" class="search" placeholder="find something..." aria-label="find something">
+                </div>
+
+                <div id="entries"></div>
+                <p id="emptyState" class="small">nothing here yet :c</p>
+            </section>
+
+            <section id="hasherPage" class="panel hidden">
+                <h2>passwordhasher</h2>
+
+                <label for="hashInput">text</label>
+                <textarea id="hashInput" rows="4" placeholder="type something..."></textarea>
+
+                <div class="buttons">
+                    <button id="hashButton" type="button">make hash</button>
+                    <button id="clearHashButton" class="secondary" type="button">clear</button>
+                </div>
+
+                <label for="hashOutput">hash</label>
+                <textarea id="hashOutput" rows="3" readonly placeholder="your hash goes here..."></textarea>
+
+                <div class="heading">
+                    <span id="hashCount" class="small">0 / 64</span>
+                    <button id="copyHashButton" class="secondary" type="button" disabled>copy hash</button>
+                </div>
+                <p id="hashMessage" class="message">one-way, not encryption.</p>
+            </section>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+
+body {
+    background: #000;
+    color: #fff;
+    font-family: "Comic Sans MS", cursive;
+    font-size: 14px;
+    margin: 25px;
+}
+
+main {
+    max-width: 550px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: normal;
+}
+
+h2 {
+    font-size: 17px;
+    font-weight: normal;
+}
+
+p {
+    color: #aaa;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input, textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    background: #000;
+    color: white;
+    border: 1px solid #555;
+    padding: 8px;
+    font-family: inherit;
+    margin-top: 5px;
+}
+
+button {
+    background: #fff;
+    color: #000;
+    border: 0;
+    padding: 7px 12px;
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #ccc;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.panel {
+    padding: 0;
+    margin-bottom: 20px;
+    border: 0;
+    background: transparent;
+}
+
+.heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    margin: 15px 0;
+}
+
+.secondary, .tab {
+    background: #222;
+    color: white;
+}
+
+.tab.active {
+    background: white;
+    color: black;
+}
+
+.entry {
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+}
+
+.entry h3 {
+    font-weight: normal;
+}
+
+.entry-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.small {
+    font-size: 12px;
+    color: #777;
+}
+
+.message {
+    color: #aaa;
+}
